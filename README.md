@@ -1,130 +1,197 @@
-ASTU Employee Management System (EMS)
+# ASTU Employee Management System (EMS)
 
-Adama Science and Technology University (ASTU), Ethiopia
+**Adama Science and Technology University (ASTU), Ethiopia**
 
-A collaborative Software Engineering academic project focused on requirements engineering, product definition, software requirements specification, system modeling, and verification and validation for a proposed Employee Management System.
+A collaborative undergraduate Software Engineering academic project focused on requirements analysis, specification, and UML modeling for a proposed Employee Management System.
 
 ---
 
-1. Project Overview
+## 1. Project Overview
 
-The ASTU Employee Management System (EMS) is a proposed information system intended to support employee-related information management and administrative processes within the university context.
+The ASTU Employee Management System (EMS) is a proposed information system designed to support employee-related information management and administrative processes within a hypothetical university organizational environment.
 
-This project focuses on understanding organizational needs, defining product requirements, specifying software requirements, modeling the proposed system, and preparing verification and validation documentation.
+This project analyzes an assumed employee-management environment associated with Adama Science and Technology University (ASTU), identifies potential organizational problems, defines system requirements, and develops UML models for the proposed system.
 
-Project status: Requirements engineering and system modeling.
+**Project Type:** Undergraduate Software Engineering Academic Assignment
+**Discipline:** Software Requirements Engineering
+**Team Size:** 4 members
+**Project Approach:** Documentation-driven requirements engineering and system modeling
+**Implementation Status:** Not applicable — software implementation is explicitly excluded.
 
-Project type: Academic — Software Engineering.
+**Repository:** https://github.com/tamirattezera/astu-employee-management-system
 
-Team size: 4 members.
+## 2. Project Objectives
 
-Repository: "ASTU Employee Management System" (https://github.com/tamirattezera/astu-employee-management-system)
+The project aims to:
 
-2. Project Objectives
+- Analyze the organizational context of the hypothetical employee-management environment.
+- Identify existing process limitations and organizational problems.
+- Define the general and specific objectives of the proposed system.
+- Establish realistic system scope and boundaries.
+- Identify relevant stakeholders and system actors.
+- Specify functional and non-functional requirements.
+- Develop the required UML diagrams and Use Case Descriptions.
+- Review the consistency, completeness, and correctness of the requirements and system models.
+- Prepare an academically defensible final project report.
 
-- Understand the organizational context and system background.
-- Identify stakeholders, problems, and opportunities.
-- Define product vision, objectives, and scope.
-- Develop a Product Requirements Document (PRD).
-- Specify Functional Requirements (FR).
-- Specify Non-Functional Requirements (NFR).
-- Develop a Software Requirements Specification (SRS).
-- Create appropriate UML and system models.
-- Establish requirements traceability.
-- Develop test scenarios and test case specifications.
-- Perform requirements verification and validation reviews.
+## 3. Project Scope
 
-3. Project Scope
+The proposed system covers six confirmed functional modules:
 
-In Scope
+1. Employee Management
+2. Department Management
+3. Position Management
+4. Attendance Management
+5. Leave Management
+6. Reporting
 
-- Organizational discovery and analysis.
-- Product requirements documentation.
-- Functional and non-functional requirements.
-- Software requirements specification.
-- UML and conceptual system modeling.
-- Mermaid and PlantUML diagrams.
-- Requirements traceability.
-- Test scenarios and test case specifications.
-- Requirements verification and validation.
-- Academic technical documentation.
+### In Scope
 
-Out of Scope
+- Organizational background and problem analysis.
+- Existing-system analysis.
+- Proposed-system definition.
+- Functional requirements.
+- Non-functional requirements.
+- System users and actors.
+- Use Case Diagram and Use Case Descriptions.
+- Class Diagram.
+- Sequence Diagram.
+- Component Diagram.
+- Collaboration Diagram.
+- Activity Diagram.
+- State Chart Diagram.
+- Deployment Diagram.
+- Requirements validation and consistency review.
 
-- Application implementation.
-- Frontend and backend development.
+### Out of Scope
+
+- Frontend and backend implementation.
 - Database implementation.
 - API development.
+- Programming language and framework selection for implementation.
 - Software deployment.
-- Production infrastructure.
+- Payroll processing.
+- Recruitment management.
+- Biometric hardware integration.
+- Full university ERP functionality.
+- Additional modules not required by the instructor or approved through scope change.
 
-This is a documentation-driven academic project. No implemented application is implied by these deliverables.
+**Important:** This project specifies and models a proposed system. It does not deliver an operational application.
 
-4. Documentation Architecture
+## 4. Academic Report Structure
 
-Directory| Purpose
-"docs/00-foundation/"| Project foundation and terminology
-"docs/01-discovery/"| Organizational context, background, problems, stakeholders
-"docs/02-product-definition/"| Product Requirements Document
-"docs/03-requirements-engineering/"| FR, NFR, SRS, traceability
-"docs/04-system-modeling/"| System models and explanations
-"docs/05-verification-and-validation/"| Validation, scenarios, test cases, reports
-"docs/06-project-management/"| Project planning, risks, and changes
-"docs/references/"| Academic and technical references
-"diagrams/"| Editable Mermaid and PlantUML diagram sources
-"team/"| Team responsibilities and collaboration records
+The primary deliverable is one integrated report following the instructor-provided structure.
 
-5. System Modeling
+### Chapter 1: Introduction
 
-The project uses text-based diagramming tools:
+- 1.0 Introduction
+- 1.1 Background
+- 1.2 Problem Statement
+- 1.3 Objective
+  - 1.3.1 General Objective
+  - 1.3.2 Specific Objectives
+- 1.4 Scope
+- 1.5 Significance
+- 1.6 Feasibility
 
-- Mermaid: System context, activity, sequence, ER, state, and process diagrams.
-- PlantUML: Formal UML use-case and class diagrams where appropriate.
+### Chapter 2: Existing System
 
-All diagrams must be consistent with the documented requirements and use appropriate modeling notation.
+Analysis of the hypothetical existing employee-management environment, including processes, workflows, limitations, and identified problems.
 
-6. Team Collaboration
+### Chapter 3: Proposed System
 
-This project is developed collaboratively by four team members.
+- 3.1 Functional Requirements
+- 3.2 Non-Functional Requirements
+- 3.3 System Users / Actors
+- 3.4 Diagrams / System Models
+  - 3.4.1 Use Case Diagram and Use Case Descriptions
+  - 3.4.2 Class Diagram
+  - 3.4.3 Sequence Diagram
+  - 3.4.4 Component Diagram
+  - 3.4.5 Collaboration Diagram
+  - 3.4.6 Activity Diagram
+  - 3.4.7 State Chart Diagram
+  - 3.4.8 Deployment Diagram
 
-- Each member uses their own GitHub account.
-- Work is organized through task-specific branches.
-- Contributions are committed with meaningful messages.
-- Significant changes are reviewed through pull requests.
-- Approved changes are integrated into "main".
-- All members participate in cross-review.
+The instructor's organization and numbering take priority over alternative academic documentation structures.
 
-See ""CONTRIBUTING.md"" (CONTRIBUTING.md) and the ""team/"" (team/) directory.
+## 5. Documentation Organization
 
-7. Engineering Workflow
+The project follows a lean documentation approach.
 
-"DISCOVER → ANALYZE → DEFINE → SPECIFY → MODEL → TRACE → VALIDATE → FINALIZE"
+- `README.md` — Project overview, scope, and navigation.
+- `docs/report/` — Integrated academic report.
+- `docs/diagrams/` — Editable UML diagram sources.
+- `docs/references/` — Necessary academic and technical references.
+- `team/` — Essential team responsibilities and collaboration information.
+- `CONTRIBUTING.md` — Team contribution and collaboration guidelines.
 
-Work is completed incrementally. Each phase is reviewed before the next major phase begins.
+The integrated report is the primary source of truth for project requirements and analysis.
 
-8. Evidence and Academic Integrity
+## 6. System Modeling
 
-Institutional facts must be supported by reliable evidence.
-Use the following classifications:
+All eight instructor-required UML diagram types will be developed using appropriate modeling notation.
 
-- "[VERIFIED]" — Supported by reliable evidence.
-- "[USER-PROVIDED]" — Supplied by the project team.
-- "[ASSUMPTION]" — Not yet verified.
-- "[PROPOSED]" — Suggested design decision.
-- "[REQUIRES VALIDATION]" — Requires stakeholder or authoritative confirmation.
+The team may use:
 
-The proposed system must not be represented as an officially approved ASTU system without supporting evidence.
+- **PlantUML** for formal UML diagrams.
+- **Mermaid** for supported diagrams and supplementary visual representations.
 
-9. Current Project Status
+Diagram sources should remain editable and consistent with the documented requirements.
 
-Current phase: Repository initialization and team coordination.
+Every diagram must have a clear modeling purpose and should represent only the relevant system behavior, relationships, or structure.
 
-Next milestone: Project foundation and organizational discovery.
+## 7. Team Collaboration
 
-Project progress must be updated based on actual completed and reviewed work.
+The project is organized around four team members.
 
-10. Academic Notice
+Initial responsibility areas include:
 
-This repository supports an academic Software Engineering assignment. All team members are responsible for understanding, reviewing, and defending the submitted work.
+- Project coordination and report integration.
+- Introduction and existing-system analysis.
+- Requirements and actor analysis.
+- UML modeling and diagram quality assurance.
 
-The final deliverables must follow the official assignment instructions and assessment criteria.
+Responsibilities will be agreed upon by the team.
+
+All members should participate in cross-review and understand the final academic deliverables.
+
+## 8. Engineering Workflow
+
+The project follows an incremental engineering workflow:
+
+**DISCOVER → INSPECT → UNDERSTAND → ANALYZE → SPECIFY → MODEL → VALIDATE → DOCUMENT → REVIEW → FINALIZE**
+
+Each phase must produce a meaningful, reviewed result before the next major phase begins.
+
+## 9. Evidence and Academic Integrity
+
+ASTU provides the institutional context for this hypothetical academic scenario.
+
+Organizational processes, existing-system limitations, institutional practices, and operational problems are treated as assumptions unless supported by reliable evidence.
+
+The following classifications are used:
+
+- `[VERIFIED]` — Supported by reliable evidence.
+- `[USER-PROVIDED]` — Supplied by the project team.
+- `[ASSUMPTION]` — Hypothetical or not independently verified.
+- `[PROPOSED]` — Suggested system behavior or design decision.
+- `[REQUIRES VALIDATION]` — Requires further confirmation.
+
+No unsupported institutional statistics, policies, interviews, or observations will be presented as facts.
+
+## 10. Project Status
+
+**Current Phase:** Phase 0 — Repository Inspection and Project Foundation.
+
+**Current Known Progress:** Repository and README initialization, as reported by the project team.
+
+Further progress will be recorded only after actual work has been completed and reviewed.
+
+## 11. Academic Notice
+
+This repository supports an undergraduate Software Engineering academic assignment.
+
+The objective is to demonstrate the team's ability to analyze an organizational problem, identify system requirements, develop appropriate UML models, and justify engineering decisions.
+
+The final submission must comply with the instructor-provided project instructions and assessment criteria.
