@@ -41,3 +41,23 @@ The specific objectives of this project are:
 5. To develop use case descriptions that explain how system actors interact with the proposed system.
 6. To develop the required UML models to represent the proposed system's structure, behavior, interactions, and deployment view.
 7. To validate the consistency, completeness, and traceability of the documented requirements and system models.
+
+## 1.4 Scope
+
+The proposed Employee Management System (EMS) is intended to support the management and coordination of employee-related information and administrative activities within the defined hypothetical organizational context associated with Adama Science and Technology University (ASTU), Ethiopia. The system scope covers six functional modules: Employee Management, Department Management, Position Management, Attendance Management, Leave Management, and Reporting.
+
+**Employee Management:** The system will support the creation, maintenance, updating, retrieval, and management of employee records. Employees will be able to access and view their own relevant information, subject to their authorized access.
+
+**Department Management:** The system will support the management of department information and the organization of departments within the defined organizational structure.
+
+**Position Management:** The system will support the management of position information and the association of employees with their respective positions.
+
+**Attendance Management:** The system will support the recording, management, retrieval, and monitoring of employee attendance information. It will not require biometric devices or other specialized attendance-recording hardware.
+
+**Leave Management:** The system will support the submission and management of employee leave requests, including reviewing requests, recording approval decisions, and tracking request status. Employees will be able to submit leave requests and monitor their status.
+
+**Reporting:** The system will support the generation and retrieval of administrative reports using relevant information maintained across the six functional modules. Its reporting capabilities will focus on administrative information needs rather than advanced predictive analytics or business intelligence.
+
+The project scope is limited to requirements analysis, specification, and system modeling. It includes examining the hypothetical existing organizational scenario, identifying stakeholders and system requirements, defining system actors and use cases, developing the required UML models, and validating the consistency and completeness of the documented requirements and models.
+
+The proposed system does not include payroll or salary processing, recruitment and applicant management, biometric hardware integration, or full enterprise resource planning (ERP) functionality. The academic project also excludes software programming and implementation, database implementation, API development, and actual system deployment. Any organizational processes or policies that have not been independently verified will be treated as assumptions requiring validation rather than established ASTU practices.
