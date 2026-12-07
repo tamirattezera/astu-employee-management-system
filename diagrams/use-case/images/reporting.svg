@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="669px" preserveAspectRatio="none" style="width:821px;height:669px;" version="1.1" viewBox="0 0 821 669" width="821px" zoomAndPan="magnify"><defs><filter height="300%" id="f18475eynbe419" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><!--MD5=[cf5d1588ae0bb3d1e12d448482124750]
+cluster ASTU Employee Management System--><rect fill="#FFFFFF" filter="url(#f18475eynbe419)" height="634" style="stroke: #000000; stroke-width: 1.5;" width="367.07" x="211" y="24"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="292" x="248.535" y="38.9951">ASTU Employee Management System</text><!--MD5=[6cec3e5e68caa3a098de20211edd1db7]
+cluster Reporting--><polygon fill="#FFFFFF" filter="url(#f18475eynbe419)" points="235,67,318,67,325,89.2969,554.07,89.2969,554.07,634,235,634,235,67" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="235" x2="325" y1="89.2969" y2="89.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="77" x="239" y="81.9951">Reporting</text><ellipse cx="394.5353" cy="219.9971" fill="#FEFECE" filter="url(#f18475eynbe419)" rx="143.5353" ry="31.1071" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="85" x="352.0353" y="208.3486">UC-REP-001</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="269" x="260.0353" y="224.6455">Generate Employee Information Report</text><ellipse cx="394.5435" cy="127.9987" fill="#FEFECE" filter="url(#f18475eynbe419)" rx="118.6435" ry="26.1287" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="85" x="352.0435" y="119.2854">UC-REP-002</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="203" x="293.0435" y="135.5823">Generate Department Report</text><ellipse cx="394.542" cy="588.0024" fill="#FEFECE" filter="url(#f18475eynbe419)" rx="139.712" ry="30.3424" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="85" x="352.042" y="576.354">UC-REP-003</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="261" x="264.042" y="592.6508">Generate Position Assignment Report</text><ellipse cx="394.5415" cy="496.9963" fill="#FEFECE" filter="url(#f18475eynbe419)" rx="117.7815" ry="25.9563" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="85" x="352.0415" y="488.4685">UC-REP-004</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="200" x="294.5415" y="504.7654">Generate Attendance Report</text><ellipse cx="394.5448" cy="408.999" fill="#FEFECE" filter="url(#f18475eynbe419)" rx="124.7448" ry="27.349" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="85" x="352.0448" y="398.9787">UC-REP-005</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="223" x="283.0448" y="415.2756">Generate Leave Request Report</text><ellipse cx="394.5378" cy="316.0016" fill="#FEFECE" filter="url(#f18475eynbe419)" rx="138.7578" ry="30.1516" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="85" x="352.0378" y="304.3531">UC-REP-006</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="259" x="265.0378" y="320.65">Retrieve Previously Generated Report</text><!--MD5=[97ab183161fd5d1db7fba7485cf76add]
+entity Admin--><ellipse cx="98.5" cy="319.7" fill="#FEFECE" filter="url(#f18475eynbe419)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M98.5,327.7 L98.5,354.7 M85.5,335.7 L111.5,335.7 M98.5,354.7 L85.5,369.7 M98.5,354.7 L111.5,369.7 " fill="none" filter="url(#f18475eynbe419)" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="130" x="6" y="388.1951">Administrative Staff</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="185" x="6" y="404.492">(with reporting permission)</text><!--MD5=[24dfcd96b441fe03d0c31121fb2dfd4b]
+entity Management--><ellipse cx="98.5" cy="452.7" fill="#FEFECE" filter="url(#f18475eynbe419)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M98.5,460.7 L98.5,487.7 M85.5,468.7 L111.5,468.7 M98.5,487.7 L85.5,502.7 M98.5,487.7 L111.5,502.7 " fill="none" filter="url(#f18475eynbe419)" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="91" x="6" y="521.1951">Management</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="185" x="6" y="537.492">(with reporting permission)</text><!--MD5=[455e6e2cd5a7577dc856615ef818768c]
+entity Approver--><ellipse cx="98.5" cy="186.7" fill="#FEFECE" filter="url(#f18475eynbe419)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M98.5,194.7 L98.5,221.7 M85.5,202.7 L111.5,202.7 M98.5,221.7 L85.5,236.7 M98.5,221.7 L111.5,236.7 " fill="none" filter="url(#f18475eynbe419)" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="141" x="6" y="255.1951">Authorized Approver</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="185" x="6" y="271.492">(with reporting permission)</text><path d="M598.07,288.3 L598.07,312 L533.78,316 L598.07,320 L598.07,343.6984 A0,0 0 0 0 598.07,343.6984 L809.07,343.6984 A0,0 0 0 0 809.07,343.6984 L809.07,298.3 L799.07,288.3 L598.07,288.3 A0,0 0 0 0 598.07,288.3 " fill="#FBFB77" filter="url(#f18475eynbe419)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M799.07,288.3 L799.07,298.3 L809.07,298.3 L799.07,288.3 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="181" x="604.07" y="305.3669">All reporting access requires</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="190" x="604.07" y="320.4997">the corresponding permission</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="156" x="604.07" y="335.6325">to be explicitly assigned.</text><!--MD5=[328f2cb34e0a95c39bfedb5c572bfa21]
+link Admin to REP001--><path d="M173.24,310.06 C179.62,304.37 185.67,298.32 191,292 C198.69,282.89 193.7,275.47 203,268 C221.88,252.83 244.94,242.38 268.42,235.2 " fill="none" id="Admin-REP001" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[cc6b61264ebd915ef59253d583e35786]
+link Admin to REP002--><path d="M177.48,310.13 C182.67,304.54 187.29,298.5 191,292 C204.4,268.53 185.1,191.25 203,171 C221.86,149.66 248.86,137.69 276.63,131.25 " fill="none" id="Admin-REP002" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[1804fc2fe49285d6ab050cbd9075905e]
+link Admin to REP003--><path d="M177.44,407.9 C182.63,413.48 187.27,419.51 191,426 C203.7,448.08 186.31,520.76 203,540 C218.76,558.17 240.29,569.97 263.21,577.53 " fill="none" id="Admin-REP003" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[20911edd7c25026001de6ee6e5a762a6]
+link Admin to REP004--><path d="M174.08,408.03 C180.21,413.67 185.98,419.68 191,426 C199.43,436.6 192.59,445.34 203,454 C225.03,472.33 253.27,483.24 281.23,489.64 " fill="none" id="Admin-REP004" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[d2529d9dd77f21487a665a32f7dc0ae3]
+link Admin to REP005--><path d="M191.33,374.61 C224.18,380.2 261.34,386.52 294.76,392.2 " fill="none" id="Admin-REP005" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[c62fad77b3809bcdba197e48c9706744]
+link Admin to REP006--><path d="M191.33,345.57 C218.88,341.54 249.45,337.07 278.31,332.85 " fill="none" id="Admin-REP006" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[d250ee290f19cbe413e1e8f5f784f32d]
+link Management to REP001--><path d="M178.05,442.77 C183.03,437.29 187.46,431.37 191,425 C208.01,394.42 180.45,294.76 203,268 C217.84,250.39 238.1,238.73 259.89,231.11 " fill="none" id="Management-REP001" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[eb889508c0b946f3a403b0e2e289bff3]
+link Management to REP002--><path d="M178.25,442.88 C183.19,437.38 187.55,431.42 191,425 C204.37,400.11 184.84,192.65 203,171 C221.42,149.05 248.43,136.9 276.37,130.48 " fill="none" id="Management-REP002" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[d52701fa1a36ebf6fd2f43670e5f3053]
+link Management to REP003--><path d="M191.4,535.68 C195.29,537.2 199.17,538.64 203,540 C232.1,550.31 264.44,559.33 294.09,566.68 " fill="none" id="Management-REP003" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[a8626da46effc33b30993062ab8782f2]
+link Management to REP004--><path d="M191.33,493.56 C218.37,494.02 248.33,494.53 276.72,495.01 " fill="none" id="Management-REP004" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[f652be89393cf089b939a3865eaa57bf]
+link Management to REP005--><path d="M191.29,457.65 C195.24,456.38 199.15,455.16 203,454 C235.39,444.27 271.38,435.3 303.29,427.98 " fill="none" id="Management-REP005" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[e2ce789d7eba71b10c5af790d7f552e1]
+link Management to REP006--><path d="M176.82,442.72 C182.15,437.23 186.98,431.31 191,425 C205.83,401.69 183.98,384.04 203,364 C219.79,346.31 242.06,334.75 265.45,327.29 " fill="none" id="Management-REP006" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[76ecbfcc82b85bd2fed515b6cd9c92d7]
+link Approver to REP001--><path d="M191.33,224.13 C210.37,223.74 230.85,223.32 251.22,222.9 " fill="none" id="Approver-REP001" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[efd5a80c3c6447508cfe608bb47ec00d]
+link Approver to REP002--><path d="M188.58,176.79 C193.41,174.72 198.23,172.77 203,171 C233.68,159.62 268.31,150.71 299.54,144.02 " fill="none" id="Approver-REP002" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[f822ebc8bfb8b836014efe116fc5c4ac]
+link Approver to REP003--><path d="M178.24,275.12 C183.18,280.62 187.55,286.58 191,293 C204.02,317.2 185.59,518.74 203,540 C218.13,558.47 239.23,570.43 261.91,578.06 " fill="none" id="Approver-REP003" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[a43e15ff05575c82c605aadae511f15d]
+link Approver to REP004--><path d="M178.06,275.22 C183.04,280.7 187.47,286.63 191,293 C208.41,324.37 179.57,426.83 203,454 C221.82,475.83 249.15,487.9 277.26,494.29 " fill="none" id="Approver-REP004" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[3d63c8f5cf8d9094b878f559c1329394]
+link Approver to REP005--><path d="M177,275.16 C182.29,280.68 187.07,286.63 191,293 C207.81,320.23 181.11,340.65 203,364 C221.48,383.71 246.86,395.52 273.07,402.44 " fill="none" id="Approver-REP005" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[d58131c31e715fd065a90d2c66c091a7]
+link Approver to REP006--><path d="M191.5,265.05 C195.36,266.43 199.21,267.75 203,269 C232.45,278.69 265.04,287.43 294.82,294.67 " fill="none" id="Approver-REP006" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[cc04a4dc51144fa64cbcf8cd8614e4df]
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Administrative Staff\n(with reporting permission)" as Admin
+actor "Management\n(with reporting permission)" as Management
+actor "Authorized Approver\n(with reporting permission)" as Approver
+
+rectangle "ASTU Employee Management System" {
+    package "Reporting" {
+        usecase "UC-REP-001\nGenerate Employee Information Report" as REP001
+        usecase "UC-REP-002\nGenerate Department Report" as REP002
+        usecase "UC-REP-003\nGenerate Position Assignment Report" as REP003
+        usecase "UC-REP-004\nGenerate Attendance Report" as REP004
+        usecase "UC-REP-005\nGenerate Leave Request Report" as REP005
+        usecase "UC-REP-006\nRetrieve Previously Generated Report" as REP006
+    }
+}
+
+Admin - - REP001
+Admin - - REP002
+Admin - - REP003
+Admin - - REP004
+Admin - - REP005
+Admin - - REP006
+
+Management - - REP001
+Management - - REP002
+Management - - REP003
+Management - - REP004
+Management - - REP005
+Management - - REP006
+
+Approver - - REP001
+Approver - - REP002
+Approver - - REP003
+Approver - - REP004
+Approver - - REP005
+Approver - - REP006
+
+note right of REP006
+  All reporting access requires
+  the corresponding permission
+  to be explicitly assigned.
+end note
+
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 13:22:07 EAT 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 25.0.5.1+2-1-26.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1183px" preserveAspectRatio="none" style="width:878px;height:1183px;" version="1.1" viewBox="0 0 878 1183" width="878px" zoomAndPan="magnify"><defs><filter height="300%" id="fbt12l3jtnw0m" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><!--MD5=[cf5d1588ae0bb3d1e12d448482124750]
+cluster ASTU Employee Management System--><rect fill="#FFFFFF" filter="url(#fbt12l3jtnw0m)" height="1148" style="stroke: #000000; stroke-width: 1.5;" width="325.59" x="302" y="24"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="292" x="318.795" y="38.9951">ASTU Employee Management System</text><!--MD5=[e85c20e599f3c85d4cc8dc89bad95fda]
+cluster Attendance Management--><polygon fill="#FFFFFF" filter="url(#fbt12l3jtnw0m)" points="326,616,529,616,536,638.2969,603.59,638.2969,603.59,1148,326,1148,326,616" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="326" x2="536" y1="638.2969" y2="638.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="197" x="330" y="630.9951">Attendance Management</text><!--MD5=[f99eb22f10fb3d5f8ff55cc06087cf8a]
+cluster Leave Management--><polygon fill="#FFFFFF" filter="url(#fbt12l3jtnw0m)" points="326.73,67,485.73,67,492.73,89.2969,602.86,89.2969,602.86,592,326.73,592,326.73,67" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="326.73" x2="492.73" y1="89.2969" y2="89.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="153" x="330.73" y="81.9951">Leave Management</text><ellipse cx="464.7887" cy="934.0017" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="119.4587" ry="26.2917" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="84" x="422.7887" y="925.0743">UC-ATT-001</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="206" x="361.7887" y="941.3712">Record Employee Attendance</text><ellipse cx="464.7874" cy="759.0015" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="111.8074" ry="24.7615" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="84" x="422.7874" y="751.7234">UC-ATT-002</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="178" x="375.7874" y="768.0203">View Attendance Records</text><ellipse cx="464.7902" cy="1107.004" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="114.6702" ry="25.334" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="84" x="422.7902" y="1099.1067">UC-ATT-003</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="189" x="370.2902" y="1115.4036">Correct Attendance Record</text><ellipse cx="464.7926" cy="1020.9965" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="116.0326" ry="25.6065" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="84" x="422.7926" y="1012.8054">UC-ATT-004</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="194" x="367.7926" y="1029.1023">Search Attendance Records</text><ellipse cx="464.7911" cy="675.0016" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="100.9911" ry="24.1516" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="84" x="422.7911" y="668.6882">UC-ATT-005</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="151" x="389.2911" y="684.9851">View Own Attendance</text><ellipse cx="464.7944" cy="845.9989" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="122.7944" ry="26.9589" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="84" x="422.7944" y="836.3577">UC-ATT-006</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="217" x="356.2944" y="852.6545">Generate Attendance Summary</text><ellipse cx="464.7925" cy="296.995" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="103.2225" ry="24.075" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="82" x="423.7925" y="290.5611">UC-LEV-001</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="155" x="387.2925" y="306.8579">Submit Leave Request</text><ellipse cx="464.7947" cy="212.9969" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="112.6847" ry="24.9369" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="82" x="423.7947" y="205.4471">UC-LEV-002</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="182" x="373.7947" y="221.744">View Own Leave Requests</text><ellipse cx="464.7943" cy="466.0029" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="122.0643" ry="26.8129" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="82" x="423.7943" y="456.4433">UC-LEV-003</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="215" x="357.2943" y="472.7401">View Assigned Leave Requests</text><ellipse cx="464.7882" cy="379.9976" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="108.0382" ry="24.0076" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="82" x="423.7882" y="373.4533">UC-LEV-004</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="163" x="383.2882" y="389.7502">Process Leave Request</text><ellipse cx="464.7855" cy="127.9951" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="115.6255" ry="25.5251" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="82" x="423.7855" y="119.8125">UC-LEV-006</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="193" x="368.2855" y="136.1093">Track Leave Request Status</text><ellipse cx="464.7882" cy="551.9976" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="108.0382" ry="24.0076" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="82" x="423.7882" y="545.4533">UC-LEV-007</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="163" x="383.2882" y="561.7502">Retrieve Leave Records</text><!--MD5=[cade383c679c4100475c230cbe0e5423]
+entity Employee--><ellipse cx="144" cy="223.85" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M144,231.85 L144,258.85 M131,239.85 L157,239.85 M144,258.85 L131,273.85 M144,258.85 L157,273.85 " fill="none" filter="url(#fbt12l3jtnw0m)" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="68" x="110" y="292.3451">Employee</text><!--MD5=[97ab183161fd5d1db7fba7485cf76add]
+entity Admin--><ellipse cx="144" cy="814.85" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M144,822.85 L144,849.85 M131,830.85 L157,830.85 M144,849.85 L131,864.85 M144,849.85 L157,864.85 " fill="none" filter="url(#fbt12l3jtnw0m)" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="130" x="79" y="883.3451">Administrative Staff</text><!--MD5=[d14e43b5504324a6260d52a8a62d287d]
+entity AdminCorrection--><ellipse cx="144" cy="1067.7" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M144,1075.7 L144,1102.7 M131,1083.7 L157,1083.7 M144,1102.7 L131,1117.7 M144,1102.7 L157,1117.7 " fill="none" filter="url(#fbt12l3jtnw0m)" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="130" x="6" y="1136.1951">Administrative Staff</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="276" x="6" y="1152.492">(with attendance-correction permission)</text><!--MD5=[455e6e2cd5a7577dc856615ef818768c]
+entity Approver--><ellipse cx="144" cy="408.85" fill="#FEFECE" filter="url(#fbt12l3jtnw0m)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M144,416.85 L144,443.85 M131,424.85 L157,424.85 M144,443.85 L131,458.85 M144,443.85 L157,458.85 " fill="none" filter="url(#fbt12l3jtnw0m)" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="141" x="73.5" y="477.3451">Authorized Approver</text><path d="M647.59,1086.87 L647.59,1103 L579.69,1107 L647.59,1111 L647.59,1127.1356 A0,0 0 0 0 647.59,1127.1356 L866.59,1127.1356 A0,0 0 0 0 866.59,1127.1356 L866.59,1096.87 L856.59,1086.87 L647.59,1086.87 A0,0 0 0 0 647.59,1086.87 " fill="#FBFB77" filter="url(#fbt12l3jtnw0m)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M856.59,1086.87 L856.59,1096.87 L866.59,1096.87 L856.59,1086.87 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="198" x="653.59" y="1103.9369">Attendance correction requires</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="193" x="653.59" y="1119.0697">explicitly assigned permission.</text><path d="M658.59,359.87 L658.59,376 L573.06,380 L658.59,384 L658.59,400.1356 A0,0 0 0 0 658.59,400.1356 L855.59,400.1356 A0,0 0 0 0 855.59,400.1356 L855.59,369.87 L845.59,359.87 L658.59,359.87 A0,0 0 0 0 658.59,359.87 " fill="#FBFB77" filter="url(#fbt12l3jtnw0m)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M845.59,359.87 L845.59,369.87 L855.59,369.87 L845.59,359.87 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="176" x="664.59" y="376.9369">Approvers can process only</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="159" x="664.59" y="392.0697">assigned leave requests.</text><!--MD5=[4e63a822b0eb16e61d53040e40f6ea38]
+link Employee to ATT005--><path d="M178.4,274.97 C211.3,296.71 259.75,334.76 282,382 C301.92,424.29 268.13,553.07 294,592 C316.25,625.47 356.08,645.92 391.58,658.14 " fill="none" id="Employee-ATT005" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[06cdfc5b830f034709c9a8970bc5b6b8]
+link Employee to LEV001--><path d="M178.21,259.38 C224.14,265.43 308.76,276.57 374.01,285.17 " fill="none" id="Employee-LEV001" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[3acfcfffc0a2ad437545a9b341e38d35]
+link Employee to LEV002--><path d="M178.21,250.62 C222.55,244.78 302.93,234.19 367.15,225.73 " fill="none" id="Employee-LEV002" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[ce17b863ad3eaeadde2972f85aa5d224]
+link Employee to LEV006--><path d="M178.33,232.79 C207.72,214.07 252.23,187.72 294,171 C320.54,160.38 350.48,151.76 377.75,145.11 " fill="none" id="Employee-LEV006" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[3cc5ba60ac94fda5140913e5fd918ffc]
+link Admin to ATT001--><path d="M209.4,865.53 C235.59,873.34 266.19,882.29 294,890 C323.64,898.21 356.32,906.8 385.03,914.18 " fill="none" id="Admin-ATT001" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[bb2de9b615861bfb3b211ef1616e257c]
+link Admin to ATT002--><path d="M209.38,826.39 C235.57,818.57 266.17,809.63 294,802 C324.79,793.56 358.89,784.81 388.4,777.42 " fill="none" id="Admin-ATT002" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[fdf7149f7622efb0fba144dc87c32365]
+link Admin to ATT004--><path d="M180.93,886.95 C208.94,916.41 250.31,954.89 294,978 C317.52,990.44 344.8,999.4 370.52,1005.8 " fill="none" id="Admin-ATT004" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[05f231ecc7df4475850031d629654d3c]
+link Admin to ATT006--><path d="M209.13,846 C247.13,846 296.54,846 341.72,846 " fill="none" id="Admin-ATT006" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[eaef6966305b1651b539fb7003157889]
+link Admin to LEV007--><path d="M165.6,805.24 C190.67,759 236.81,683.69 294,635 C326.6,607.24 370.09,586.22 404.89,572.27 " fill="none" id="Admin-LEV007" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[bd9325ef6e05ba2b301388a818916d9f]
+link AdminCorrection to ATT003--><path d="M282.05,1107 C304.66,1107 327.89,1107 349.86,1107 " fill="none" id="AdminCorrection-ATT003" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[1d07f3c5844a5c100e737aed0560d38b]
+link Approver to LEV003--><path d="M214.96,445.71 C254.46,448.93 304.79,453.03 349.84,456.71 " fill="none" id="Approver-LEV003" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[e732f8179790a20e25448cf078dbf42f]
+link Approver to LEV004--><path d="M214.96,426.83 C263.99,417.61 329.71,405.24 381.3,395.53 " fill="none" id="Approver-LEV004" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[6d1dae7613ecf7cf5e4b1245313dd7e7]
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+actor Employee
+actor "Administrative Staff" as Admin
+actor "Administrative Staff\n(with attendance-correction permission)" as AdminCorrection
+actor "Authorized Approver" as Approver
+
+rectangle "ASTU Employee Management System" {
+    package "Attendance Management" {
+        usecase "UC-ATT-001\nRecord Employee Attendance" as ATT001
+        usecase "UC-ATT-002\nView Attendance Records" as ATT002
+        usecase "UC-ATT-003\nCorrect Attendance Record" as ATT003
+        usecase "UC-ATT-004\nSearch Attendance Records" as ATT004
+        usecase "UC-ATT-005\nView Own Attendance" as ATT005
+        usecase "UC-ATT-006\nGenerate Attendance Summary" as ATT006
+    }
+
+    package "Leave Management" {
+        usecase "UC-LEV-001\nSubmit Leave Request" as LEV001
+        usecase "UC-LEV-002\nView Own Leave Requests" as LEV002
+        usecase "UC-LEV-003\nView Assigned Leave Requests" as LEV003
+        usecase "UC-LEV-004\nProcess Leave Request" as LEV004
+        usecase "UC-LEV-006\nTrack Leave Request Status" as LEV006
+        usecase "UC-LEV-007\nRetrieve Leave Records" as LEV007
+    }
+}
+
+Employee - - ATT005
+Employee - - LEV001
+Employee - - LEV002
+Employee - - LEV006
+
+Admin - - ATT001
+Admin - - ATT002
+Admin - - ATT004
+Admin - - ATT006
+Admin - - LEV007
+
+AdminCorrection - - ATT003
+
+Approver - - LEV003
+Approver - - LEV004
+
+note right of ATT003
+  Attendance correction requires
+  explicitly assigned permission.
+end note
+
+note right of LEV004
+  Approvers can process only
+  assigned leave requests.
+end note
+
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 13:22:07 EAT 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 25.0.5.1+2-1-26.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>

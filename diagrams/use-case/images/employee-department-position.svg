@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1576px" preserveAspectRatio="none" style="width:523px;height:1576px;" version="1.1" viewBox="0 0 523 1576" width="523px" zoomAndPan="magnify"><defs><filter height="300%" id="fbwh09imzzqh1" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><!--MD5=[cf5d1588ae0bb3d1e12d448482124750]
+cluster ASTU Employee Management System--><rect fill="#FFFFFF" filter="url(#fbwh09imzzqh1)" height="1541" style="stroke: #000000; stroke-width: 1.5;" width="356.56" x="156" y="24"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="292" x="188.28" y="38.9951">ASTU Employee Management System</text><!--MD5=[95521a1ac43b8f56024e729fa2308bce]
+cluster Employee Management--><polygon fill="#FFFFFF" filter="url(#fbwh09imzzqh1)" points="194.38,67,382.38,67,389.38,89.2969,474.18,89.2969,474.18,510,194.38,510,194.38,67" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="194.38" x2="389.38" y1="89.2969" y2="89.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="182" x="198.38" y="81.9951">Employee Management</text><!--MD5=[a877d6140b07fc0a990f2d46c7541250]
+cluster Department Management--><polygon fill="#FFFFFF" filter="url(#fbwh09imzzqh1)" points="180,1088,385,1088,392,1110.2969,488.56,1110.2969,488.56,1541,180,1541,180,1088" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="180" x2="392" y1="1110.2969" y2="1110.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="199" x="184" y="1102.9951">Department Management</text><!--MD5=[03d31afe5bfd0e3a461e6062bf0c257d]
+cluster Position Management--><polygon fill="#FFFFFF" filter="url(#fbwh09imzzqh1)" points="180.48,534,355.48,534,362.48,556.2969,488.09,556.2969,488.09,1064,180.48,1064,180.48,534" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="180.48" x2="362.48" y1="556.2969" y2="556.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="169" x="184.48" y="548.9951">Position Management</text><ellipse cx="334.2791" cy="469.0018" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="110.5591" ry="24.5118" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="87" x="290.7791" y="462.1246">UC-EMP-001</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="172" x="248.2791" y="478.4215">Create Employee Record</text><ellipse cx="334.2849" cy="384.9954" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="105.4549" ry="24.1354" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="87" x="290.7849" y="378.6565">UC-EMP-002</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="158" x="255.2849" y="394.9533">View Employee Record</text><ellipse cx="334.2764" cy="300.9973" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="111.5364" ry="24.7073" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="87" x="290.7764" y="293.9066">UC-EMP-003</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="176" x="246.2764" y="310.2034">Update Employee Record</text><ellipse cx="334.2779" cy="215.9996" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="113.0479" ry="25.0096" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="87" x="290.7779" y="208.5793">UC-EMP-004</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="182" x="243.2779" y="224.8762">Search Employee Records</text><ellipse cx="334.2794" cy="128.9999" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="123.8994" ry="27.1799" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="87" x="290.7794" y="119.2362">UC-EMP-005</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="220" x="224.2794" y="135.5331">View Own Employee Information</text><ellipse cx="334.2772" cy="1499.9954" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="114.2772" ry="25.2554" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="86" x="291.2772" y="1492.2656">UC-DEP-001</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="187" x="240.7772" y="1508.5625">Create Department Record</text><ellipse cx="334.282" cy="1415.0044" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="110.722" ry="24.5444" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="86" x="291.282" y="1408.0478">UC-DEP-002</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="173" x="247.782" y="1424.3446">View Department Record</text><ellipse cx="334.2777" cy="1329.9995" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="115.3477" ry="25.4695" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="86" x="291.2777" y="1322.0378">UC-DEP-003</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="191" x="238.7777" y="1338.3347">Update Department Record</text><ellipse cx="334.2794" cy="1243.9999" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="116.9994" ry="25.7999" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="86" x="291.2794" y="1235.681">UC-DEP-004</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="197" x="235.7794" y="1251.9779">Search Department Records</text><ellipse cx="334.2809" cy="1152.9962" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="138.2809" ry="30.0562" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="86" x="291.2809" y="1141.3477">UC-DEP-005</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="258" x="205.2809" y="1157.6446">Associate Employee with Department</text><ellipse cx="334.2788" cy="1023.9978" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="105.9688" ry="24.1078" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="86" x="291.2788" y="1017.6155">UC-POS-001</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="159" x="254.7788" y="1033.9124">Create Position Record</text><ellipse cx="334.2781" cy="941.0019" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="97.5881" ry="24.2619" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="86" x="291.2781" y="934.8609">UC-POS-002</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="145" x="261.7781" y="951.1578">View Position Record</text><ellipse cx="334.2841" cy="858.0028" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="108.3641" ry="24.0728" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="86" x="291.2841" y="851.5616">UC-POS-003</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="163" x="252.7841" y="867.8585">Update Position Record</text><ellipse cx="334.2808" cy="775.0022" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="109.7608" ry="24.3522" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="86" x="291.2808" y="768.2554">UC-POS-004</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="169" x="249.7808" y="784.5522">Search Position Records</text><ellipse cx="334.2827" cy="689.9985" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="116.4427" ry="25.6885" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="86" x="291.2827" y="681.7999">UC-POS-005</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="195" x="236.7827" y="698.0968">Assign Position to Employee</text><ellipse cx="334.2842" cy="599.0008" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="137.8042" ry="29.9608" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="86" x="291.2842" y="587.3524">UC-POS-006</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="257" x="205.7842" y="603.6493">View Employees Assigned to Position</text><!--MD5=[cade383c679c4100475c230cbe0e5423]
+entity Employee--><ellipse cx="71" cy="97.85" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M71,105.85 L71,132.85 M58,113.85 L84,113.85 M71,132.85 L58,147.85 M71,132.85 L84,147.85 " fill="none" filter="url(#fbwh09imzzqh1)" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="68" x="37" y="166.3451">Employee</text><!--MD5=[97ab183161fd5d1db7fba7485cf76add]
+entity Admin--><ellipse cx="71" cy="826.85" fill="#FEFECE" filter="url(#fbwh09imzzqh1)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M71,834.85 L71,861.85 M58,842.85 L84,842.85 M71,861.85 L58,876.85 M71,861.85 L84,876.85 " fill="none" filter="url(#fbwh09imzzqh1)" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="130" x="6" y="895.3451">Administrative Staff</text><!--MD5=[c177698133415be4d02b74ea2593f573]
+link Employee to EMP005--><path d="M105.36,129 C132.12,129 171.44,129 209.91,129 " fill="none" id="Employee-EMP005" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[578866d4b4d34499d8434908effe093e]
+link Admin to EMP001--><path d="M71.41,816.98 C72.64,753.28 83.9,629.93 148,553 C175.58,519.9 218.95,499.27 256.8,486.74 " fill="none" id="Admin-EMP001" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[cba21fcb40a7fa7a5e98951c05d48a05]
+link Admin to EMP002--><path d="M73.6,817.05 C78.23,720.55 94.87,482.77 148,427 C169.16,404.79 199.4,393.18 229.32,387.39 " fill="none" id="Admin-EMP002" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[fc497637deb625df9b8dfb9e6a281936]
+link Admin to EMP003--><path d="M72.29,816.96 C73.92,707.41 84.28,411.79 148,343 C167.61,321.83 195.46,310.22 223.63,304.12 " fill="none" id="Admin-EMP003" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[07460c44fec1caada6bdcb6125d0e478]
+link Admin to EMP004--><path d="M71.35,817.02 C70.3,695.62 73.79,341.18 148,259 C167.14,237.8 194.5,226.02 222.34,219.71 " fill="none" id="Admin-EMP004" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[ecef87fe81dd40e6aa11bfa70906a361]
+link Admin to DEP001--><path d="M71.35,898.98 C70.3,1020.38 73.79,1374.82 148,1457 C166.92,1477.95 193.87,1489.71 221.38,1496.07 " fill="none" id="Admin-DEP001" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[469de26ec037c64a2c983593d5ea57e5]
+link Admin to DEP002--><path d="M72.29,899.04 C73.92,1008.59 84.28,1304.21 148,1373 C167.72,1394.29 195.78,1405.91 224.11,1411.99 " fill="none" id="Admin-DEP002" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[81b1d250cb29cf50baaeca2107cb841a]
+link Admin to DEP003--><path d="M73.66,899.1 C78.42,995.35 95.29,1231.44 148,1287 C167.09,1307.12 193.6,1318.67 220.61,1325.1 " fill="none" id="Admin-DEP003" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[0a401e3a86412d5397b7602d1158c05e]
+link Admin to DEP004--><path d="M75.67,899 C83.79,980.48 106,1158.58 148,1201 C167.17,1220.36 193.22,1231.71 219.74,1238.2 " fill="none" id="Admin-DEP004" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[301a06da36199e89ce8872f5b58ea3bc]
+link Admin to DEP005--><path d="M77.79,899.13 C86.1,944.47 105.41,1017.19 148,1064 C175.26,1093.96 214.77,1114.85 250.3,1128.82 " fill="none" id="Admin-DEP005" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[563eaf04dae8b402c748912e47c8766a]
+link Admin to POS001--><path d="M86.86,898.99 C99.07,926.86 119.08,962.31 148,983 C172.65,1000.64 203.51,1010.9 232.93,1016.8 " fill="none" id="Admin-POS001" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[256f9316fe27d35bcc58188243ba1def]
+link Admin to POS002--><path d="M136.08,895.05 C140.06,896.84 144.05,898.51 148,900 C180.82,912.4 218.4,921.58 251.1,928.07 " fill="none" id="Admin-POS002" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[59010104f50404bad8a2cea67b6932e3]
+link Admin to POS003--><path d="M136.25,858 C163.15,858 195.16,858 225.47,858 " fill="none" id="Admin-POS003" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[375dcfc1f022a1d86847a57a665e9776]
+link Admin to POS004--><path d="M136.08,820.95 C140.06,819.16 144.05,817.49 148,816 C178.66,804.41 213.48,795.64 244.59,789.24 " fill="none" id="Admin-POS004" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[73240fb40d448c7c480b252cf147bd33]
+link Admin to POS005--><path d="M86.93,817.1 C99.16,789.27 119.19,753.84 148,733 C170.74,716.55 198.81,706.28 226.16,699.9 " fill="none" id="Admin-POS005" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[72397ccf54240aae7946cbfc532cc843]
+link Admin to POS006--><path d="M75.46,817.24 C81.73,769.55 99.23,691.47 148,647 C165.68,630.88 188.07,620.03 211.12,612.76 " fill="none" id="Admin-POS006" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[cb5c78ccc2ea28dd2438de3f78363cca]
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+actor Employee
+actor "Administrative Staff" as Admin
+
+rectangle "ASTU Employee Management System" {
+    package "Employee Management" {
+        usecase "UC-EMP-001\nCreate Employee Record" as EMP001
+        usecase "UC-EMP-002\nView Employee Record" as EMP002
+        usecase "UC-EMP-003\nUpdate Employee Record" as EMP003
+        usecase "UC-EMP-004\nSearch Employee Records" as EMP004
+        usecase "UC-EMP-005\nView Own Employee Information" as EMP005
+    }
+
+    package "Department Management" {
+        usecase "UC-DEP-001\nCreate Department Record" as DEP001
+        usecase "UC-DEP-002\nView Department Record" as DEP002
+        usecase "UC-DEP-003\nUpdate Department Record" as DEP003
+        usecase "UC-DEP-004\nSearch Department Records" as DEP004
+        usecase "UC-DEP-005\nAssociate Employee with Department" as DEP005
+    }
+
+    package "Position Management" {
+        usecase "UC-POS-001\nCreate Position Record" as POS001
+        usecase "UC-POS-002\nView Position Record" as POS002
+        usecase "UC-POS-003\nUpdate Position Record" as POS003
+        usecase "UC-POS-004\nSearch Position Records" as POS004
+        usecase "UC-POS-005\nAssign Position to Employee" as POS005
+        usecase "UC-POS-006\nView Employees Assigned to Position" as POS006
+    }
+}
+
+Employee - - EMP005
+
+Admin - - EMP001
+Admin - - EMP002
+Admin - - EMP003
+Admin - - EMP004
+
+Admin - - DEP001
+Admin - - DEP002
+Admin - - DEP003
+Admin - - DEP004
+Admin - - DEP005
+
+Admin - - POS001
+Admin - - POS002
+Admin - - POS003
+Admin - - POS004
+Admin - - POS005
+Admin - - POS006
+
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 13:22:07 EAT 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 25.0.5.1+2-1-26.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>

@@ -1,26 +1,38 @@
 # ASTU EMS Use Case Diagrams
 
-## Diagram Inventory
+This directory contains the conceptual overview and four detailed formal UML
+Use Case diagrams.
 
-| File | Description |
+## Diagram Index
+
+| Diagram | Description | View |
+|---|---|---|
+| Conceptual Overview | Actors and six business modules | [Mermaid source](use-case-diagram.mmd) |
+| Employee, Department and Position | Employee and organizational management | [View diagram](view/employee-department-position.md) |
+| Attendance and Leave | Attendance and leave workflows | [View diagram](view/attendance-leave.md) |
+| Reporting | Authorized reporting functions | [View diagram](view/reporting.md) |
+| Authentication | Shared Log In and Log Out capability | [View diagram](view/authentication.md) |
+
+## Formal UML Sources
+
+The four detailed diagrams use PlantUML UML Use Case notation.
+
+| Diagram | PlantUML source |
 |---|---|
-| `use-case-diagram.mmd` | High-level conceptual overview of actors and six business modules |
-| `employee-department-position.puml` | Formal UML Use Case diagram for employee, department, and position management |
-| `attendance-leave.puml` | Formal UML Use Case diagram for attendance and leave management |
-| `reporting.puml` | Formal UML Use Case diagram for reporting |
-| `authentication.puml` | Formal UML Use Case diagram for shared login and logout |
+| Employee, Department and Position | [employee-department-position.puml](employee-department-position.puml) |
+| Attendance and Leave | [attendance-leave.puml](attendance-leave.puml) |
+| Reporting | [reporting.puml](reporting.puml) |
+| Authentication | [authentication.puml](authentication.puml) |
 
-The Mermaid overview is a conceptual actor-to-module view, not a detailed UML Use Case diagram. The four `.puml` files use PlantUML UML Use Case notation.
-
-## Rendering
+## Rendering and Validation
 
 Check PlantUML syntax:
 
     plantuml -checkonly diagrams/use-case/*.puml
 
-Render all formal UML diagrams as SVG:
+Render all formal diagrams:
 
-    mkdir -p /tmp/astu-ems-plantuml-review
     plantuml -tsvg -o /tmp/astu-ems-plantuml-review diagrams/use-case/*.puml
 
-Rendered review files should remain outside the project repository unless explicitly required.
+The SVG exports in `images/` are provided for direct viewing on GitHub.
+The `.puml` files remain the editable source of truth.
