@@ -1,0 +1,44 @@
+flowchart LR
+    Admin["Actor: Administrative Staff"]
+    Management["Actor: Management"]
+    Approver["Actor: Authorized Approver"]
+
+    subgraph EMS["ASTU Employee Management System"]
+        subgraph REP["Reporting"]
+            REP001(["UC-REP-001<br/>Generate Employee Information Report"])
+            REP002(["UC-REP-002<br/>Generate Department Report"])
+            REP003(["UC-REP-003<br/>Generate Position Assignment Report"])
+            REP004(["UC-REP-004<br/>Generate Attendance Report"])
+            REP005(["UC-REP-005<br/>Generate Leave Request Report"])
+            REP006(["UC-REP-006<br/>Retrieve Previously Generated Report"])
+        end
+    end
+
+    Admin --- REP001
+    Admin --- REP002
+    Admin --- REP003
+    Admin --- REP004
+    Admin --- REP005
+    Admin --- REP006
+
+    Management --- REP001
+    Management --- REP002
+    Management --- REP003
+    Management --- REP004
+    Management --- REP005
+    Management --- REP006
+
+    Approver --- REP001
+    Approver --- REP002
+    Approver --- REP003
+    Approver --- REP004
+    Approver --- REP005
+    Approver --- REP006
+
+    PermissionNote["Access condition: Each actor must have the corresponding reporting permission explicitly assigned."]
+    PermissionNote -.-> REP001
+    PermissionNote -.-> REP002
+    PermissionNote -.-> REP003
+    PermissionNote -.-> REP004
+    PermissionNote -.-> REP005
+    PermissionNote -.-> REP006

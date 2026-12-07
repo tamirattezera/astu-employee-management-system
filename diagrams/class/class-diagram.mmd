@@ -1,0 +1,49 @@
+classDiagram
+    class Employee {
+        employeeId
+        name
+        personalInformation
+        employmentInformation
+    }
+
+    class Department {
+        departmentId
+        name
+    }
+
+    class Position {
+        positionId
+        title
+    }
+
+    class AttendanceRecord {
+        attendanceDate
+        reportingPeriodContext
+    }
+
+    class LeaveRequest {
+        requestInformation
+        status
+        processingOutcome
+    }
+
+    class GeneratedReport {
+        reportCategory
+        generatedContent
+        generationAndRetentionInformation
+    }
+
+    Employee -- Department : associated with
+    Employee -- Position : assigned to
+    Employee -- AttendanceRecord : has records
+    Employee -- LeaveRequest : submits
+
+    GeneratedReport ..> Employee : may use information from
+    GeneratedReport ..> Department : may use information from
+    GeneratedReport ..> Position : may use information from
+    GeneratedReport ..> AttendanceRecord : may use information from
+    GeneratedReport ..> LeaveRequest : may use information from
+
+    %% Multiplicities are intentionally omitted where unresolved.
+    %% Authorized Approver is a permission-based actor, not a class.
+    %% CD-01 through CD-07 remain open.

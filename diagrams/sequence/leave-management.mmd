@@ -1,0 +1,93 @@
+sequenceDiagram
+    autonumber
+    actor Employee
+    participant EMS as Employee Management System
+    participant LR as Leave Request
+    actor Approver as Authorized Approver
+
+    Note over Employee,Approver: The following phases represent separate use-case interactions. Assignment timing and rules are outside this model.
+
+    rect rgb(235, 242, 250)
+        Note over Employee,LR: UC-LEV-001: Submit Leave Request
+
+        Employee->>EMS: Request leave submission
+        EMS->>EMS: Check submission permission
+
+        alt Submission not authorized
+            EMS-->>Employee: Deny submission
+        else Submission authorized
+            EMS-->>Employee: Present leave submission function
+            Employee->>EMS: Submit required leave information
+            EMS->>EMS: Validate submitted information
+
+            alt Information missing or invalid
+                EMS-->>Employee: Identify errors and request correction
+            else Information valid
+                EMS->>LR: Record leave request
+
+                alt Request recorded successfully
+                    LR-->>EMS: Confirm request recording
+                    EMS-->>Employee: Confirm successful submission
+                else Recording unsuccessful
+                    LR-->>EMS: Report recording failure
+                    EMS-->>Employee: Report submission failure
+                end
+            end
+        end
+    end
+
+    rect rgb(240, 248, 240)
+        Note over Approver,LR: UC-LEV-003: View Assigned Leave Requests
+
+        Approver->>EMS: Request assigned leave requests
+        EMS->>EMS: Check viewing permission
+
+        alt Viewing not authorized
+            EMS-->>Approver: Deny access
+        else Viewing authorized
+            EMS->>LR: Retrieve requests assigned to approver
+
+            alt No assigned requests
+                LR-->>EMS: Return no assigned requests
+                EMS-->>Approver: Display empty result
+            else Assigned requests available
+                LR-->>EMS: Return assigned requests
+                EMS-->>Approver: Display permitted request information
+            end
+        end
+    end
+
+    rect rgb(250, 245, 235)
+        Note over Approver,LR: UC-LEV-004: Process Leave Request
+
+        Approver->>EMS: Select an assigned leave request
+        EMS->>LR: Retrieve selected request
+
+        alt Request unavailable
+            LR-->>EMS: Report unavailable request
+            EMS-->>Approver: Inform approver
+        else Request retrieved
+            LR-->>EMS: Return request information
+            EMS-->>Approver: Display permitted request information
+            Approver->>EMS: Submit approval or rejection decision
+            EMS->>EMS: Validate approver authorization and request eligibility
+
+            alt Approver unauthorized or request not assigned
+                EMS-->>Approver: Deny processing
+            else Request not eligible
+                EMS-->>Approver: Report processing ineligibility
+            else Decision accepted
+                alt Approver approves request
+                    EMS->>LR: Record approval and update request status
+                    LR-->>EMS: Confirm status update
+                    EMS-->>Approver: Confirm successful approval
+                else Approver rejects request
+                    EMS->>LR: Record rejection and update request status
+                    LR-->>EMS: Confirm status update
+                    EMS-->>Approver: Confirm successful rejection
+                end
+            end
+        end
+
+        Note over EMS,LR: If no decision is submitted, no processing occurs and the request is not changed.
+    end

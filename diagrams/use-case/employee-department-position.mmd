@@ -1,0 +1,50 @@
+flowchart LR
+    Employee["Actor: Employee"]
+    Admin["Actor: Administrative Staff"]
+
+    subgraph EMS["ASTU Employee Management System"]
+        subgraph EMP["Employee Management"]
+            EMP001(["UC-EMP-001<br/>Create Employee Record"])
+            EMP002(["UC-EMP-002<br/>View Employee Record"])
+            EMP003(["UC-EMP-003<br/>Update Employee Record"])
+            EMP004(["UC-EMP-004<br/>Search Employee Records"])
+            EMP005(["UC-EMP-005<br/>View Own Employee Information"])
+        end
+
+        subgraph DEP["Department Management"]
+            DEP001(["UC-DEP-001<br/>Create Department Record"])
+            DEP002(["UC-DEP-002<br/>View Department Record"])
+            DEP003(["UC-DEP-003<br/>Update Department Record"])
+            DEP004(["UC-DEP-004<br/>Search Department Records"])
+            DEP005(["UC-DEP-005<br/>Associate Employee with Department"])
+        end
+
+        subgraph POS["Position Management"]
+            POS001(["UC-POS-001<br/>Create Position Record"])
+            POS002(["UC-POS-002<br/>View Position Record"])
+            POS003(["UC-POS-003<br/>Update Position Record"])
+            POS004(["UC-POS-004<br/>Search Position Records"])
+            POS005(["UC-POS-005<br/>Assign Position to Employee"])
+            POS006(["UC-POS-006<br/>View Employees Assigned to Position"])
+        end
+    end
+
+    Employee --- EMP005
+
+    Admin --- EMP001
+    Admin --- EMP002
+    Admin --- EMP003
+    Admin --- EMP004
+
+    Admin --- DEP001
+    Admin --- DEP002
+    Admin --- DEP003
+    Admin --- DEP004
+    Admin --- DEP005
+
+    Admin --- POS001
+    Admin --- POS002
+    Admin --- POS003
+    Admin --- POS004
+    Admin --- POS005
+    Admin --- POS006

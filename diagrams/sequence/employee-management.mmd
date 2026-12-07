@@ -1,0 +1,67 @@
+sequenceDiagram
+    autonumber
+    actor Admin as Administrative Staff
+    participant EMS as Employee Management System
+    participant Record as Employee Record
+
+    alt UC-EMP-001: Create Employee Record
+        Admin->>EMS: Request employee record creation
+        EMS->>EMS: Check create permission
+
+        alt Access denied
+            EMS-->>Admin: Deny creation request
+        else Access authorized
+            EMS-->>Admin: Present employee creation function
+            Admin->>EMS: Submit employee information
+            EMS->>EMS: Validate required information
+
+            alt Information missing or invalid
+                EMS-->>Admin: Identify errors and request correction
+            else Information valid
+                EMS->>Record: Create employee record
+
+                alt Record created successfully
+                    Record-->>EMS: Confirm creation
+                    EMS-->>Admin: Confirm successful creation
+                else Creation unsuccessful
+                    Record-->>EMS: Report creation failure
+                    EMS-->>Admin: Report operation failure
+                end
+            end
+        end
+
+    else UC-EMP-003: Update Employee Record
+        Admin->>EMS: Request employee record update
+        EMS->>EMS: Check update permission
+
+        alt Access denied
+            EMS-->>Admin: Deny update request
+        else Access authorized
+            Admin->>EMS: Identify employee record
+            EMS->>Record: Retrieve existing record
+
+            alt Record not found or unavailable
+                Record-->>EMS: Report unavailable record
+                EMS-->>Admin: Inform user that record is unavailable
+            else Record retrieved
+                Record-->>EMS: Return permitted employee information
+                EMS-->>Admin: Display permitted information
+                Admin->>EMS: Submit updated information
+                EMS->>EMS: Validate updated information
+
+                alt Information missing or invalid
+                    EMS-->>Admin: Identify errors and request correction
+                else Information valid
+                    EMS->>Record: Save employee information
+
+                    alt Update successful
+                        Record-->>EMS: Confirm saved changes
+                        EMS-->>Admin: Confirm successful update
+                    else Update unsuccessful
+                        Record-->>EMS: Report update failure
+                        EMS-->>Admin: Report operation failure
+                    end
+                end
+            end
+        end
+    end

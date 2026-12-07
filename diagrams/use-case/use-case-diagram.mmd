@@ -1,0 +1,30 @@
+flowchart LR
+    Employee["Actor: Employee"]
+    Admin["Actor: Administrative Staff"]
+    Approver["Actor: Authorized Approver"]
+    Management["Actor: Management"]
+
+    subgraph EMS["ASTU Employee Management System"]
+        EM["Employee Management"]
+        DM["Department Management"]
+        PM["Position Management"]
+        AM["Attendance Management"]
+        LM["Leave Management"]
+        RM["Reporting"]
+    end
+
+    Employee --- EM
+    Employee --- AM
+    Employee --- LM
+
+    Admin --- EM
+    Admin --- DM
+    Admin --- PM
+    Admin --- AM
+    Admin --- LM
+    Admin --- RM
+
+    Approver --- LM
+    Approver --- RM
+
+    Management --- RM
