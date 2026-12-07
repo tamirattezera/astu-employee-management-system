@@ -1441,3 +1441,77 @@ UC-LEV-005 was retired during requirements review. Its identifier is intentional
 - The system reports whether retrieval succeeded or failed.
 
 **Related Functional Requirements:** FR-REP-006, FR-REP-007
+
+## 8. Shared Authentication Use Cases
+
+The following use cases describe authentication behavior shared by all four primary actors: Employee, Administrative Staff, Authorized Approver, and Management. They are counted once each and do not introduce an additional actor or functional module.
+
+### UC-AUTH-001 — Log In
+
+**Primary Actor:** Registered User (Employee, Administrative Staff, Authorized Approver, or Management)
+
+**Preconditions:**
+
+- The person has a registered user account.
+- The person is not currently authenticated.
+
+**Main Success Scenario:**
+
+1. The user requests access to the EMS.
+2. The system presents the authentication function.
+3. The user provides the required authentication information.
+4. The user submits the information.
+5. The system validates the supplied information.
+6. The system establishes authenticated access for the user.
+7. The system makes the functions permitted by the user's assigned permissions available.
+
+**Alternative Flows:**
+
+- A1: The supplied authentication information is missing or invalid. The system denies authentication and informs the user.
+- A2: The authentication operation cannot be completed. The system reports that authentication was unsuccessful and does not grant protected access.
+
+**Postconditions:**
+
+- Success: The user is authenticated and can access functions permitted by their assigned permissions.
+- Failure: The user is not granted authenticated access to protected functions.
+
+**Verification Criteria:**
+
+- A registered user with valid authentication information can log in.
+- The system denies login when the supplied authentication information is invalid.
+- An unauthenticated user cannot access protected functions.
+- After successful authentication, the user can access only functions permitted by their assigned permissions.
+
+**Related Functional Requirements:** FR-AUTH-001
+
+### UC-AUTH-002 — Log Out
+
+**Primary Actor:** Authenticated User (Employee, Administrative Staff, Authorized Approver, or Management)
+
+**Preconditions:**
+
+- The user is authenticated and has access to the EMS.
+
+**Main Success Scenario:**
+
+1. The user requests to log out.
+2. The system processes the logout request.
+3. The system terminates the user's authenticated access.
+4. The system confirms that the user has logged out.
+
+**Alternative Flows:**
+
+- A1: The logout operation cannot be completed. The system informs the user that logout was unsuccessful and does not report successful termination.
+
+**Postconditions:**
+
+- Success: The user's authenticated access is terminated.
+- Failure: The system does not report successful logout when authenticated access has not been terminated.
+
+**Verification Criteria:**
+
+- An authenticated user can log out.
+- After successful logout, the user cannot continue accessing protected functions through the terminated authenticated access.
+- The system confirms successful logout only when authenticated access has been terminated.
+
+**Related Functional Requirements:** FR-AUTH-002

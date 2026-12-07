@@ -1,0 +1,42 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+actor Employee
+actor "Administrative Staff" as Admin
+actor "Authorized Approver" as Approver
+actor Management
+
+rectangle "ASTU Employee Management System" {
+    package "Shared Authentication Capability" {
+        usecase "UC-AUTH-001\nLog In" as AUTH001
+        usecase "UC-AUTH-002\nLog Out" as AUTH002
+    }
+}
+
+Employee -- AUTH001
+Employee -- AUTH002
+
+Admin -- AUTH001
+Admin -- AUTH002
+
+Approver -- AUTH001
+Approver -- AUTH002
+
+Management -- AUTH001
+Management -- AUTH002
+
+note right of AUTH001
+  Authentication establishes
+  the user's identity.
+
+  It does not automatically grant
+  permissions to system functions.
+end note
+
+note right of AUTH002
+  Logging out terminates
+  the authenticated access.
+end note
+
+@enduml

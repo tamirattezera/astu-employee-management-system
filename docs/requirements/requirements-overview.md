@@ -22,6 +22,8 @@ The requirements baseline covers six approved functional modules:
 
 The requirements address employee records, organizational records, attendance, leave requests, and administrative reporting.
 
+In addition to the six business modules, the system has a shared authentication capability represented by two functional requirements (FR-AUTH-001 and FR-AUTH-002). Authentication is cross-cutting and is not counted as a seventh module.
+
 The system is specified at the requirements and conceptual-design level. Software implementation, database implementation, APIs, payroll, recruitment, biometric hardware, and full ERP functionality are outside the approved project scope.
 
 ## 3. Functional Requirements
@@ -36,6 +38,8 @@ The six functional modules cover:
 - **Attendance Management:** Recording, viewing, correcting, and searching attendance records, employee self-view, and attendance summaries.
 - **Leave Management:** Submitting and tracking leave requests, viewing assigned requests, processing approval or rejection decisions, and retrieving permitted leave records.
 - **Reporting:** Generating employee, department, position assignment, attendance, and leave reports, and retrieving previously generated reports.
+
+Authentication is a shared capability used by all four primary actors to log in and log out. It does not add another business module.
 
 The complete, individually identified functional requirements are maintained in `functional-requirements.md`.
 
@@ -71,6 +75,8 @@ The proposed system has four primary actors:
 
 Access is controlled by assigned permissions rather than job titles alone. A user may hold multiple permissions where authorized.
 
+All four actor categories use the shared Log In (UC-AUTH-001) and Log Out (UC-AUTH-002) use cases. Authentication does not grant permissions beyond those assigned to the user.
+
 Important restrictions include:
 
 - Employees cannot modify their own attendance records.
@@ -83,7 +89,7 @@ The actor responsibilities and access matrix are detailed in `system-users-and-a
 
 ## 6. Use-Case Coverage
 
-The approved use-case inventory contains 34 use cases across the six functional modules.
+The approved use-case inventory contains 34 module use cases and two shared authentication use cases, for 36 unique use cases.
 
 | Module                | Use Cases |
 | --------------------- | --------: |
@@ -93,7 +99,8 @@ The approved use-case inventory contains 34 use cases across the six functional 
 | Attendance Management |         6 |
 | Leave Management      |         6 |
 | Reporting             |         6 |
-| **Total**             |    **34** |
+| Shared Authentication |         2 |
+| **Total**             |    **36** |
 
 The use cases describe the interactions between the primary actors and the proposed system. Each description includes preconditions, a main success scenario, alternative flows, postconditions, verification criteria, and related functional requirements.
 
@@ -111,6 +118,7 @@ Unique identifiers are used to organize and reference requirements and use cases
 | FR-ATT-###         | Attendance Management functional requirement |
 | FR-LEV-###         | Leave Management functional requirement      |
 | FR-REP-###         | Reporting functional requirement             |
+| FR-AUTH-###        | Shared authentication functional requirement |
 | NFR-SEC-###        | Security and Privacy requirement             |
 | NFR-USA-###        | Usability requirement                        |
 | NFR-REL-###        | Reliability requirement                      |
@@ -119,6 +127,7 @@ Unique identifiers are used to organize and reference requirements and use cases
 | NFR-COM-###        | Compatibility requirement                    |
 | NFR-ACC-###        | Accessibility requirement                    |
 | UC-XXX-###         | Use case belonging to a functional module    |
+| UC-AUTH-###        | Shared authentication use case               |
 
 The requirements follow this traceability relationship:
 
@@ -128,11 +137,11 @@ Each use case references the functional requirements it supports. The requiremen
 
 The current requirements audit confirms:
 
-- 41 unique functional requirement IDs.
-- All 41 functional requirements are referenced by use cases.
+- 43 unique functional requirement IDs: 41 across six modules and 2 for shared authentication.
+- All 43 functional requirements are referenced by use cases.
 - No unreferenced functional requirements were identified.
 - No invalid functional requirement references were identified.
-- All 34 approved use cases are represented in the use-case descriptions.
+- All 36 approved use cases are represented in the use-case descriptions: 34 module use cases and 2 shared authentication use cases.
 
 ## 8. Assumptions and Open Decisions
 
@@ -154,10 +163,10 @@ The requirements baseline is organized into the following detailed documents:
 
 | Document                         | Purpose                                                                                |
 | -------------------------------- | -------------------------------------------------------------------------------------- |
-| `functional-requirements.md`     | Defines the 41 functional requirements across six modules.                             |
+| `functional-requirements.md`     | Defines 43 functional requirements: 41 across six modules and 2 shared authentication requirements.                             |
 | `non-functional-requirements.md` | Defines the 31 non-functional requirements and records open quality-related decisions. |
 | `system-users-and-actors.md`     | Defines the four primary actors, their responsibilities, and permission model.         |
-| `use-case-descriptions.md`       | Provides detailed descriptions of the 34 approved use cases.                           |
+| `use-case-descriptions.md`       | Provides detailed descriptions of 36 use cases: 34 module use cases and 2 shared authentication use cases.                           |
 
 This overview summarizes those documents and does not replace them.
 

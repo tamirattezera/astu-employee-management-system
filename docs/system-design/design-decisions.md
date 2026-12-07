@@ -27,6 +27,7 @@ It provides a reference for maintaining consistency across requirements and syst
 | DD-005 | Attendance correction shall require explicitly assigned attendance-correction permission.                                                                                 | Protects attendance information from unauthorized modification.                           | Functional Requirements; System Users and Actors | Approved |
 | DD-006 | Successfully generated reports shall be retained for later retrieval by authorized users.                                                                                 | Establishes the approved report-retention behavior without assuming a retention duration. | FR-REP-006; NFR-REL-004                          | Approved |
 | DD-007 | The Reporting module shall use relevant information from other functional modules without replacing ownership of their source records.                                    | Maintains separation of functional responsibilities.                                      | System Design Overview; Conceptual Data Model    | Approved |
+| DD-008 | Authentication shall be a shared system capability supporting Log In and Log Out for all four primary actors; it is not a seventh functional module. Account structure, credential design, and authentication technology remain unspecified. | Establishes common authenticated access while preserving permission-based authorization and the six-module scope. | FR-AUTH-001; FR-AUTH-002; UC-AUTH-001; UC-AUTH-002 | Approved |
 
 These decisions establish the current design baseline. They do not resolve the open questions listed below.
 
@@ -76,13 +77,13 @@ Changes must remain consistent with the approved project scope and requirements.
 
 ## 7. Document Status
 
-**Approved decisions:** 7
+**Approved decisions:** 8
 
 **Open conceptual decisions:** 7
 
 **Open non-functional decisions:** 6
 
-**Total recorded decisions and questions:** 20
+**Total recorded decisions and questions:** 21
 
 **Status:** Initial design decisions register prepared from the approved requirements and conceptual design baseline.
 

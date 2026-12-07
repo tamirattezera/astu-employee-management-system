@@ -1,0 +1,56 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+actor Employee
+actor "Administrative Staff" as Admin
+actor "Administrative Staff\n(with attendance-correction permission)" as AdminCorrection
+actor "Authorized Approver" as Approver
+
+rectangle "ASTU Employee Management System" {
+    package "Attendance Management" {
+        usecase "UC-ATT-001\nRecord Employee Attendance" as ATT001
+        usecase "UC-ATT-002\nView Attendance Records" as ATT002
+        usecase "UC-ATT-003\nCorrect Attendance Record" as ATT003
+        usecase "UC-ATT-004\nSearch Attendance Records" as ATT004
+        usecase "UC-ATT-005\nView Own Attendance" as ATT005
+        usecase "UC-ATT-006\nGenerate Attendance Summary" as ATT006
+    }
+
+    package "Leave Management" {
+        usecase "UC-LEV-001\nSubmit Leave Request" as LEV001
+        usecase "UC-LEV-002\nView Own Leave Requests" as LEV002
+        usecase "UC-LEV-003\nView Assigned Leave Requests" as LEV003
+        usecase "UC-LEV-004\nProcess Leave Request" as LEV004
+        usecase "UC-LEV-006\nTrack Leave Request Status" as LEV006
+        usecase "UC-LEV-007\nRetrieve Leave Records" as LEV007
+    }
+}
+
+Employee -- ATT005
+Employee -- LEV001
+Employee -- LEV002
+Employee -- LEV006
+
+Admin -- ATT001
+Admin -- ATT002
+Admin -- ATT004
+Admin -- ATT006
+Admin -- LEV007
+
+AdminCorrection -- ATT003
+
+Approver -- LEV003
+Approver -- LEV004
+
+note right of ATT003
+  Attendance correction requires
+  explicitly assigned permission.
+end note
+
+note right of LEV004
+  Approvers can process only
+  assigned leave requests.
+end note
+
+@enduml

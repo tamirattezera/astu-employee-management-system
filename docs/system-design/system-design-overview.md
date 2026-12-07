@@ -14,7 +14,7 @@ The proposed system design follows these principles:
 2. **Separation of concerns:** Each functional module has a defined responsibility.
 3. **Consistency:** System elements and relationships must use consistent terminology.
 4. **Permission-based access:** Users access functions and information according to assigned permissions.
-5. **Scope control:** The design must remain within the six approved functional modules.
+5. **Scope control:** The design retains six approved business modules and treats shared authentication as a cross-cutting capability, not an additional module.
 6. **Traceability:** System models must be traceable to approved requirements and use cases.
 7. **Uncertainty management:** Unresolved business rules must remain open until validated.
 
@@ -33,6 +33,8 @@ The system consists of six integrated functional modules:
 
 The modules support related administrative activities while maintaining their individual responsibilities.
 
+A shared authentication capability supports Log In and Log Out for all four primary actors. Authentication establishes identity before protected access but does not grant permissions beyond those assigned to the user. It is not a seventh functional module.
+
 The proposed system is an academic analysis and modeling project. Software implementation is outside the project scope.
 
 ## 4. System Actors
@@ -45,6 +47,8 @@ The system has four primary actors.
 | Administrative Staff | Manage authorized employee, department, position, attendance, and leave-record operations  |
 | Authorized Approver  | View assigned leave requests and approve or reject them                                    |
 | Management           | Generate and retrieve reports with assigned reporting permissions                          |
+
+All four actors use the shared Log In and Log Out capability. Authentication establishes the user's identity but does not grant access beyond assigned permissions.
 
 Access is controlled by assigned permissions rather than job titles alone. A user may hold multiple permissions where authorized.
 
@@ -97,7 +101,11 @@ The Reporting module does not replace or independently manage the source records
 
 The distinction between attendance summaries and attendance reports remains open for validation.
 
-## 8. Authorization and Access Control
+## 8. Authentication, Authorization and Access Control
+
+The proposed system provides shared authentication and permission-based authorization.
+
+All four primary actors shall be able to log in before accessing protected functions and log out to terminate authenticated access. Authentication establishes identity; authorization determines which operations and information the user may access.
 
 The proposed system applies permission-based access control.
 
@@ -112,7 +120,9 @@ These access rules apply across the relevant functional modules. Detailed respon
 
 ## 9. Design Boundaries and Open Decisions
 
-The system design remains within the six approved functional modules.
+The system design retains six approved functional modules and includes shared authentication as a cross-cutting capability, not an additional module.
+
+The account structure, credential design, and authentication technology remain unspecified. CD-05, concerning whether system user accounts should be separate from employee records, remains open.
 
 The following areas are outside the current design scope:
 

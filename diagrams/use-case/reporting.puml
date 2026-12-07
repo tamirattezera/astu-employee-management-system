@@ -1,0 +1,47 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Administrative Staff\n(with reporting permission)" as Admin
+actor "Management\n(with reporting permission)" as Management
+actor "Authorized Approver\n(with reporting permission)" as Approver
+
+rectangle "ASTU Employee Management System" {
+    package "Reporting" {
+        usecase "UC-REP-001\nGenerate Employee Information Report" as REP001
+        usecase "UC-REP-002\nGenerate Department Report" as REP002
+        usecase "UC-REP-003\nGenerate Position Assignment Report" as REP003
+        usecase "UC-REP-004\nGenerate Attendance Report" as REP004
+        usecase "UC-REP-005\nGenerate Leave Request Report" as REP005
+        usecase "UC-REP-006\nRetrieve Previously Generated Report" as REP006
+    }
+}
+
+Admin -- REP001
+Admin -- REP002
+Admin -- REP003
+Admin -- REP004
+Admin -- REP005
+Admin -- REP006
+
+Management -- REP001
+Management -- REP002
+Management -- REP003
+Management -- REP004
+Management -- REP005
+Management -- REP006
+
+Approver -- REP001
+Approver -- REP002
+Approver -- REP003
+Approver -- REP004
+Approver -- REP005
+Approver -- REP006
+
+note right of REP006
+  All reporting access requires
+  the corresponding permission
+  to be explicitly assigned.
+end note
+
+@enduml

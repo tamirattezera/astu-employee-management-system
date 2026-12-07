@@ -1,0 +1,55 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+actor Employee
+actor "Administrative Staff" as Admin
+
+rectangle "ASTU Employee Management System" {
+    package "Employee Management" {
+        usecase "UC-EMP-001\nCreate Employee Record" as EMP001
+        usecase "UC-EMP-002\nView Employee Record" as EMP002
+        usecase "UC-EMP-003\nUpdate Employee Record" as EMP003
+        usecase "UC-EMP-004\nSearch Employee Records" as EMP004
+        usecase "UC-EMP-005\nView Own Employee Information" as EMP005
+    }
+
+    package "Department Management" {
+        usecase "UC-DEP-001\nCreate Department Record" as DEP001
+        usecase "UC-DEP-002\nView Department Record" as DEP002
+        usecase "UC-DEP-003\nUpdate Department Record" as DEP003
+        usecase "UC-DEP-004\nSearch Department Records" as DEP004
+        usecase "UC-DEP-005\nAssociate Employee with Department" as DEP005
+    }
+
+    package "Position Management" {
+        usecase "UC-POS-001\nCreate Position Record" as POS001
+        usecase "UC-POS-002\nView Position Record" as POS002
+        usecase "UC-POS-003\nUpdate Position Record" as POS003
+        usecase "UC-POS-004\nSearch Position Records" as POS004
+        usecase "UC-POS-005\nAssign Position to Employee" as POS005
+        usecase "UC-POS-006\nView Employees Assigned to Position" as POS006
+    }
+}
+
+Employee -- EMP005
+
+Admin -- EMP001
+Admin -- EMP002
+Admin -- EMP003
+Admin -- EMP004
+
+Admin -- DEP001
+Admin -- DEP002
+Admin -- DEP003
+Admin -- DEP004
+Admin -- DEP005
+
+Admin -- POS001
+Admin -- POS002
+Admin -- POS003
+Admin -- POS004
+Admin -- POS005
+Admin -- POS006
+
+@enduml

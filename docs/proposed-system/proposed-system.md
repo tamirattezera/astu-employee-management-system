@@ -38,6 +38,14 @@ The Leave Management module shall allow employees to submit leave requests and v
 
 The Reporting module shall support generating reports covering employee information, departments, position assignments, attendance, and leave requests. Successfully generated administrative reports shall be retained for later retrieval by authorized users.
 
+### 3.1.7 Shared Authentication Capability
+
+Authentication is a shared system capability supporting all four primary actors: Employee, Administrative Staff, Authorized Approver, and Management.
+
+The system shall allow registered users to log in before accessing protected functions and allow authenticated users to log out and terminate their authenticated access. Authentication establishes the user's identity; it does not grant permissions beyond those assigned to the user.
+
+This capability is cross-cutting and is not a seventh functional module. Account structure, credential design, and authentication technology remain outside the decisions established by this requirements baseline.
+
 All functional capabilities shall operate subject to the approved role-permission rules. Access to protected information and operations shall be limited to users with the corresponding assigned permissions.
 
 Detailed functional requirements will be documented separately in `docs/requirements/functional-requirements.md`.
@@ -140,29 +148,32 @@ The system shall restrict access to protected functions and information accordin
 
 The four actors represent primary categories of system interaction rather than necessarily distinct organizational job titles. A user may hold multiple permissions where authorized.
 
+All four actors use the shared Log In and Log Out capabilities. Successful authentication does not bypass the permissions assigned to the user.
+
 Detailed actor responsibilities and use-case associations will be documented in `docs/requirements/system-users-and-actors.md`.
 
 ## 3.4 Diagrams / System Models
 
 System models will provide visual representations of the proposed system's structure, behavior, interactions, and operational organization. They complement the functional and non-functional requirements by illustrating how the system is expected to behave and how its elements relate to one another.
 
-The project currently includes four use-case diagram source files. The remaining required system models are planned for development according to the instructor's required structure.
+The project maintains one overall conceptual use-case overview and four detailed formal UML Use Case diagrams. The detailed diagrams cover Employee, Department, and Position Management; Attendance and Leave Management; Reporting; and shared Authentication. The remaining required system models are planned for development according to the instructor's required structure.
 
 ### 3.4.1 Use Case Diagram and Use Case Descriptions
 
-Use-case diagrams illustrate the interactions between the four primary actors and the six functional modules of the proposed EMS.
-
-The project uses an overall use-case overview and three detailed diagrams covering:
+The overall conceptual overview summarizes actor access to the six business modules. Four detailed formal UML Use Case diagrams represent the interactions between the four primary actors and the proposed EMS:
 
 - Employee, Department, and Position Management.
 - Attendance and Leave Management.
 - Reporting.
+- Shared Authentication, covering Log In and Log Out.
 
-The approved use-case inventory contains 34 use cases. Their detailed descriptions will specify preconditions, main success scenarios, alternative flows, postconditions, verification criteria, and related functional requirements.
+The approved use-case inventory contains 36 unique use cases: 34 module use cases and two shared authentication use cases. The authentication use cases are counted once each, although all four primary actors participate in them.
 
-The editable diagram sources are maintained in `diagrams/use-case/`, while detailed use-case descriptions will be documented in `docs/requirements/use-case-descriptions.md`.
+Detailed descriptions specify preconditions, main success scenarios, alternative flows, postconditions, verification criteria, and related functional requirements.
 
-**Modeling note:** The current diagram sources use Mermaid flowcharts with UML-inspired conventions. They are not native UML Use Case diagram notation.
+The editable diagram sources are maintained in `diagrams/use-case/`, while detailed use-case descriptions are documented in `docs/requirements/use-case-descriptions.md`.
+
+**Modeling note:** The overall conceptual overview uses Mermaid flowchart notation. The four detailed diagrams use formal UML Use Case notation.
 
 ### 3.4.2 Class Diagram
 

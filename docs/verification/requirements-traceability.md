@@ -36,7 +36,7 @@ Test scenarios and the validation plan remain related verification artifacts. Th
 | P-04 | Administrative delays in leave-request processing | FR-LEV-001, FR-LEV-003, FR-LEV-004 |
 | P-05 | Difficulty tracking leave-request status | FR-LEV-002, FR-LEV-005, FR-LEV-006 |
 | P-06 | Time-consuming manual preparation of reports | FR-ATT-006, FR-REP-001–006 |
-| P-07 | Challenges maintaining confidentiality and controlling access | FR-EMP-006, FR-ATT-007, FR-LEV-008, FR-REP-007 |
+| P-07 | Challenges maintaining confidentiality and controlling access | FR-EMP-006, FR-ATT-007, FR-LEV-008, FR-REP-007, FR-AUTH-001, FR-AUTH-002 |
 | P-08 | Manual coordination between employee-management activities | FR-DEP-005, FR-POS-005, FR-POS-006, FR-REP-001–005 |
 
 These mappings describe intended relationships. They do not independently prove that the proposed system has eliminated the identified problems. Institutional practices and proposed requirements remain subject to validation.
@@ -86,6 +86,8 @@ These mappings describe intended relationships. They do not independently prove 
 | FR-REP-005 | UC-REP-005 |
 | FR-REP-006 | UC-REP-001–006 |
 | FR-REP-007 | UC-REP-001–006 |
+| FR-AUTH-001 | UC-AUTH-001 |
+| FR-AUTH-002 | UC-AUTH-002 |
 
 ### Coverage Summary
 
@@ -97,9 +99,11 @@ These mappings describe intended relationships. They do not independently prove 
 | Attendance Management | 7 | 6 |
 | Leave Management | 8 | 6 |
 | Reporting | 7 | 6 |
-| **Total** | **41** | **34** |
+| **Business-module subtotal** | **41** | **34** |
+| Shared Authentication Capability | 2 | 2 |
+| **Overall total** | **43** | **36** |
 
-Each functional requirement is represented by at least one use case. Permission requirements are associated with the protected use cases they constrain.
+Each functional requirement is represented by at least one use case. The two shared authentication use cases are counted once each and are not assigned to a seventh business module. Permission requirements are associated with the protected use cases they constrain.
 
 ## 4. Use-Case-to-Actor Mapping
 
@@ -110,23 +114,26 @@ Each functional requirement is represented by at least one use case. Permission 
 | Administrative Staff with attendance-correction permission | UC-ATT-003 |
 | Authorized Approver | UC-LEV-003, UC-LEV-004 |
 | Authorized User with reporting permission | UC-REP-001–006 |
+| Employee, Administrative Staff, Authorized Approver, and Management | UC-AUTH-001, UC-AUTH-002 |
 
 Actor conditions:
 
 - There are four primary actors: Employee, Administrative Staff, Authorized Approver, and Management.
+- All four primary actors use UC-AUTH-001 and UC-AUTH-002. These shared use cases are counted once each, not once per actor.
+- Authentication establishes identity; it does not grant permissions beyond those assigned to the user.
 - UC-ATT-003 requires explicitly assigned attendance-correction permission.
 - Approvers may process only assigned leave requests.
 - UC-REP-001–006 are available to Administrative Staff, Authorized Approvers, and Management only when corresponding reporting permission is assigned.
 - Authorized User is a permission-based designation, not an additional primary actor.
 - Employees do not receive administrative reporting access by default.
 
-The 34 use cases are unique system use cases. Reporting use cases are shared across eligible actors and must not be counted repeatedly.
+The 36 use cases are unique system use cases: 34 business-module use cases and two shared authentication use cases. Reporting use cases are shared across eligible actors, and authentication use cases are shared across all four primary actors. Shared use cases must not be counted repeatedly.
 
 ## 5. Requirement-to-Model Mapping and Status
 
 | Required Model | Related Requirements / Areas | Source Location | Recorded Status |
 | --- | --- | --- | --- |
-| Use Case Diagram | Six functional modules and authorized actors | `diagrams/use-case/` | Four source diagrams created, rendered, and visually reviewed |
+| Use Case Diagrams | Six business modules, shared authentication, and authorized actors | `diagrams/use-case/` | One Mermaid conceptual overview and four formal PlantUML UML Use Case sources; all four PlantUML sources pass syntax validation and have been rendered; visual inspection pending |
 | Class Diagram | Employee, Department, Position, Attendance, Leave Request, Report, and relationships | `diagrams/class/class-diagram.mmd` | Pending development and validation |
 | Sequence Diagram | Employee, attendance, leave, and reporting interactions | `diagrams/sequence/` | Pending development and validation |
 | Component Diagram | Six approved functional modules and dependencies | `diagrams/component/component-diagram.mmd` | Pending development and validation |
@@ -135,14 +142,17 @@ The 34 use cases are unique system use cases. Reporting use cases are shared acr
 | State Chart Diagram | Leave-request lifecycle and transitions | `diagrams/state-chart/leave-request-state.mmd` | Pending development and validation |
 | Deployment Diagram | Proposed conceptual execution environment | `diagrams/deployment/deployment-diagram.mmd` | Pending development and validation |
 
-The four reviewed use-case sources are:
+The five current use-case diagram sources are:
 
-1. `use-case-diagram.mmd` — overall EMS overview.
-2. `employee-department-position.mmd` — employee, department, and position.
-3. `attendance-leave.mmd` — attendance and leave.
-4. `reporting.mmd` — reporting.
+1. `use-case-diagram.mmd` — high-level EMS actor-to-module conceptual overview.
+2. `employee-department-position.puml` — employee, department, and position.
+3. `attendance-leave.puml` — attendance and leave.
+4. `reporting.puml` — reporting.
+5. `authentication.puml` — shared Log In and Log Out capability.
 
-The use-case sources use Mermaid flowchart-based, UML-inspired conventions. They are not native UML use-case notation. Remaining model statuses must be updated only after their actual sources have been inspected and validated. A filename alone does not establish completion.
+The overview uses Mermaid flowchart notation and is a conceptual actor-to-module view, not a formal UML Use Case diagram. The four detailed diagrams use PlantUML UML Use Case notation. All four PlantUML sources passed syntax validation and were rendered as SVG. Visual inspection remains pending.
+
+Remaining model statuses must be updated only after their actual sources have been inspected and validated. A filename or successful render alone does not establish visual review or model correctness.
 
 ### Non-Functional Modeling Considerations
 
@@ -196,10 +206,10 @@ These are unresolved decisions, not additional approved requirements. Any scope 
 | Check ID | Validation Check | Expected Result |
 | --- | --- | --- |
 | TV-001 | Problem-to-requirement coverage | All eight problems P-01–P-08 have documented mappings |
-| TV-002 | Functional requirement coverage | All 41 functional requirements appear in the mapping |
-| TV-003 | Use-case inventory | All 34 use cases are represented |
+| TV-002 | Functional requirement coverage | All 43 functional requirements, including both shared authentication requirements, appear in the mapping |
+| TV-003 | Use-case inventory | All 36 unique use cases are represented: 34 business-module use cases and two shared authentication use cases |
 | TV-004 | Requirement-to-use-case validity | Every functional requirement has at least one valid use case |
-| TV-005 | Actor coverage | All 34 use cases have an appropriate primary actor |
+| TV-005 | Actor coverage | All 36 use cases have appropriate primary actor associations; shared authentication use cases include all four primary actors |
 | TV-006 | Permission consistency | Actor associations respect the approved permission model |
 | TV-007 | UML model inventory | All eight instructor-required model types have a source location and status |
 | TV-008 | Model consistency | Models agree with approved requirements and scope |
@@ -215,15 +225,18 @@ Validation methods include document inspection, identifier checks, cross-documen
 | Item | Count / Status |
 | --- | ---: |
 | Existing-system problems | 8 |
-| Functional requirements | 41 |
+| Functional requirements | 43 |
 | Non-functional requirements | 31 |
 | Open NFR decisions | 6 |
 | Primary actors | 4 |
-| Detailed use cases | 34 |
+| Unique use cases | 36 (34 business-module + 2 shared authentication) |
+| Business modules | 6 |
+| Conceptual information entities | 6 |
 | Required UML model types | 8 |
-| Reviewed use-case diagram sources | 4 |
+| Current use-case diagram source files | 1 Mermaid conceptual overview + 4 formal PlantUML sources; visual inspection pending |
+| Detailed formal UML Use Case diagrams | 4 PlantUML sources; syntax validation and rendering passed; visual inspection pending |
 
-The functional requirements and use-case descriptions have been audited. Corrected mappings require post-change verification. Seven other required model types remain recorded as pending development and validation.
+The functional requirements and use-case descriptions have been updated to include shared authentication. The traceability mappings include both authentication requirements and use cases. The four detailed PlantUML Use Case sources pass syntax validation and have been rendered; visual inspection remains pending. The high-level Mermaid conceptual overview is preserved. Seven other required model types remain recorded as pending development and validation.
 
 Traceability is complete only when all required mappings are valid, models have been reviewed, validation evidence is available, and unresolved decisions remain clearly documented.
 

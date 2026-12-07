@@ -41,6 +41,8 @@ An actor represents a role that interacts with the system. A role defines the pe
 - UC-LEV-001 — Submit Leave Request
 - UC-LEV-002 — View Own Leave Requests
 - UC-LEV-006 — Track Leave Request Status
+- UC-AUTH-001 — Log In
+- UC-AUTH-002 — Log Out
 
 ### 2.2 Administrative Staff
 
@@ -76,6 +78,8 @@ An actor represents a role that interacts with the system. A role defines the pe
 - UC-ATT-006
 - UC-LEV-007
 - UC-REP-001 to UC-REP-006, when reporting permission is assigned
+- UC-AUTH-001 — Log In
+- UC-AUTH-002 — Log Out
 
 ### 2.3 Authorized Approver
 
@@ -98,6 +102,8 @@ An actor represents a role that interacts with the system. A role defines the pe
 - UC-LEV-003 — View Assigned Leave Requests
 - UC-LEV-004 — Process Leave Request
 - UC-REP-001 to UC-REP-006, only when corresponding reporting permission is assigned
+- UC-AUTH-001 — Log In
+- UC-AUTH-002 — Log Out
 
 ### 2.4 Management
 
@@ -126,6 +132,19 @@ An actor represents a role that interacts with the system. A role defines the pe
 - UC-REP-004 — Generate Attendance Report
 - UC-REP-005 — Generate Leave Request Report
 - UC-REP-006 — Retrieve Previously Generated Report
+- UC-AUTH-001 — Log In
+- UC-AUTH-002 — Log Out
+
+### 2.5 Shared Authentication Capability
+
+All four primary actor categories must use the shared authentication capability:
+
+- UC-AUTH-001 — Log In
+- UC-AUTH-002 — Log Out
+
+These use cases describe common system access behavior. They are shared by the four actors and counted once each in the overall use-case inventory. Authentication establishes the user's identity; it does not grant access beyond the user's assigned permissions.
+
+Authentication is not a functional module and is therefore not an additional row in the actor-to-module access matrix.
 
 ## 3. Actor-to-Module Access Matrix
 
@@ -177,7 +196,8 @@ The following table separates ordinary use cases from conditional reporting acce
 - UC-ATT-003 is available only to administrative staff with explicitly assigned attendance-correction permission.
 - UC-REP-001 through UC-REP-006 are shared use cases available to eligible users with the corresponding reporting permission.
 - Reporting use cases are not separate use cases for each actor.
-- The project contains 34 unique use cases across the six approved modules.
+- The project contains 36 unique use cases: 34 across the six approved modules and 2 shared authentication use cases.
+- UC-AUTH-001 and UC-AUTH-002 are available to all four primary actors and are counted once each, not once per actor.
 - There are four primary actors; Authorized User is a permission-based reporting designation, not a fifth actor.
 
 ## 6. Scope and Assumptions

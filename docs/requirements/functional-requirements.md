@@ -104,7 +104,18 @@ The Reporting module supports generating and retrieving administrative reports u
 
 **Reporting authorization constraint:** Administrative reports shall only be generated and retrieved by users assigned the corresponding reporting permissions. Employees shall not have default access to administrative reports unless explicitly authorized.
 
-## 8. General Authorization Rules
+## 8. Shared Authentication Capability
+
+Authentication is a shared system capability used by all four primary actors. It is not a seventh functional module.
+
+| ID | Functional Requirement |
+| --- | --- |
+| FR-AUTH-001 | The system shall allow registered users to authenticate before accessing protected system functions. |
+| FR-AUTH-002 | The system shall allow authenticated users to log out and terminate their authenticated access. |
+
+These requirements establish the expected login and logout behavior without specifying account structure, credential design, authentication technology, or session-management rules.
+
+## 9. General Authorization Rules
 
 The following authorization rules apply across the functional modules:
 
@@ -117,9 +128,9 @@ The following authorization rules apply across the functional modules:
 7. Reporting permissions shall be explicitly assigned and shall govern both report generation and retrieval.
 8. A user may hold multiple permissions where authorized.
 
-## 9. Requirements Summary
+## 10. Requirements Summary
 
-| Functional module     | Requirement count |
+| Requirement group     | Requirement count |
 | --------------------- | ----------------: |
 | Employee Management   |                 6 |
 | Department Management |                 6 |
@@ -127,9 +138,10 @@ The following authorization rules apply across the functional modules:
 | Attendance Management |                 7 |
 | Leave Management      |                 8 |
 | Reporting             |                 7 |
-| **Total**             |            **41** |
+| Shared Authentication |                 2 |
+| **Total**             |            **43** |
 
-## 10. Traceability
+## 11. Traceability
 
 The functional requirements are linked to the approved use cases and the problems identified in the existing-system analysis.
 
